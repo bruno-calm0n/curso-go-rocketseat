@@ -18,29 +18,53 @@ Os projetos mais avançados (07 a 10) concentram a lógica em um único pacote d
 
 ## Diagrama
 
-```mermaid
-flowchart LR
-    C[Cliente HTTP] --> M[cmd/api<br/>servidor net/http]
-    M --> H[Handler / Controller]
-    H --> D[Domínio<br/>regras]
-    H --> R[Repositório<br/>interface]
-    R --> MEM[(Memória)]
-    R --> SQ[(SQLite)]
-    R --> PG[(PostgreSQL)]
-```
+![Diagrama de arquitetura do curso-go-rocketseat](docs/arquitetura.svg)
 
 ## Linguagens e tecnologias
 
-| Tipo | Item |
-| --- | --- |
-| Linguagem | Go 1.22 a 1.24 |
-| Linguagem | SQL (migrations) |
-| Servidor HTTP | `net/http` (biblioteca padrão) |
-| Banco de dados | SQLite, via `modernc.org/sqlite` |
-| Banco de dados | PostgreSQL, via `pgx/v5` |
-| Segurança | JWT com refresh token, proteção CSRF |
-| Testes | `testing` (biblioteca padrão) |
-| Ferramentas | Go Modules |
+<table>
+  <tr>
+    <td align="center"><b>Linguagens</b></td>
+    <td>
+      <img src="https://img.shields.io/badge/Go-00ADD8?style=flat&logo=go&logoColor=white" alt="Go">
+      <img src="https://img.shields.io/badge/SQL-4479A1?style=flat" alt="SQL">
+    </td>
+  </tr>
+  <tr>
+    <td align="center"><b>Back-end</b></td>
+    <td>
+      <img src="https://img.shields.io/badge/REST-0F172A?style=flat" alt="REST">
+      net/http (biblioteca padrão)
+    </td>
+  </tr>
+  <tr>
+    <td align="center"><b>Banco de dados</b></td>
+    <td>
+      <img src="https://img.shields.io/badge/SQLite-003B57?style=flat&logo=sqlite&logoColor=white" alt="SQLite">
+      <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white" alt="PostgreSQL">
+      modernc.org/sqlite, pgx/v5
+    </td>
+  </tr>
+  <tr>
+    <td align="center"><b>Segurança</b></td>
+    <td>
+      <img src="https://img.shields.io/badge/JWT-000000?style=flat&logo=jsonwebtokens&logoColor=white" alt="JWT">
+      proteção CSRF
+    </td>
+  </tr>
+  <tr>
+    <td align="center"><b>Testes</b></td>
+    <td>
+      <img src="https://img.shields.io/badge/Go_Test-00ADD8?style=flat&logo=go&logoColor=white" alt="Go Test">
+    </td>
+  </tr>
+  <tr>
+    <td align="center"><b>Ferramentas</b></td>
+    <td>
+      Go Modules
+    </td>
+  </tr>
+</table>
 
 ## Como executar
 
